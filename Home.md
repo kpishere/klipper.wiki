@@ -10,4 +10,4 @@ Some details of this custom board (send me a message if you'd like one .. while 
 
 Schematic : 
 
-[Schematic](https://reprap.org/forum/file.php?219,file=119397,filename=PrintPiPico_0.2_7.56.17_AM.pdf)
+[PrintPiPico 0.2 7.56.17 AM.pdf](https://github.com/kpishere/klipper/files/8557304/PrintPiPico.0.2.7.56.17.AM.pdf)
